@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sitio 81 Las Brisas de Maitencillo</title>
-<meta name="claude:search" content="Publicación de venta de un sitio de 804 m² en el sector alto del Condominio Las Brisas de Maitencillo, con su precio en UF. Muestra las características del condominio, tiempos de viaje, una galería de fotos, un enlace al tour virtual 360° oficial, y los datos de contacto por WhatsApp. Página de aviso inmobiliario de estilo editorial con foto grande del mar al atardecer, fondo claro, títulos con serifa y detalles dorados.">
+<meta name="claude:search" content="Publicación de venta de un sitio de 804 m² en el sector alto del Condominio Las Brisas de Maitencillo, con su precio en UF. Lleva el logo de la corredora Enraízate Propiedades y muestra las características del condominio, tiempos de viaje, una galería de fotos, un enlace al tour virtual 360° oficial, y los datos de contacto por WhatsApp. Página de aviso inmobiliario de estilo editorial con foto grande del mar al atardecer, fondo claro, títulos con serifa y detalles dorados.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -25,7 +25,14 @@ a{color:inherit}
 .in{max-width:1240px;margin-inline:auto}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(5vw,16px)}
 nav .in{display:flex;gap:18px;align-items:center}
-nav b{flex:none;font:700 21px/1 "Cormorant Garamond",Georgia,serif}
+.lg{display:inline-grid;justify-items:center;gap:.4em;flex:none;line-height:1;color:var(--ink);text-decoration:none}
+.lg b{font:300 1em/1 Figtree,system-ui,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.lg u{text-decoration:none;color:var(--gold);font-weight:600}
+.lg small{font:500 max(.19em,11px)/1 Figtree,system-ui,sans-serif;letter-spacing:.5em;margin-right:-.5em;text-transform:uppercase;color:var(--gold)}
+.lg .i{position:relative;display:inline-block}
+.lg svg{position:absolute;left:50%;bottom:.72em;width:.42em;height:.42em;translate:-50% 0;overflow:visible;fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+nav .lg{font-size:28px;padding-top:8px}
+footer .lg{display:grid;justify-content:center;margin:14px 0 26px;font-size:52px;--ink:#fff;--gold:#e3cfa6}
 .scroll{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
 .scroll a{flex:none;padding:14px 12px;text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid #0000}
 .scroll a:hover{border-color:var(--gold)}
@@ -99,13 +106,13 @@ dialog button{position:absolute;top:50%;translate:0 -50%;width:52px;height:52px;
 .contact .big{font:700 clamp(36px,6.4vw,60px)/1.1 "Cormorant Garamond",Georgia,serif;margin:14px 0;text-decoration:none;display:block}
 .contact .row{justify-content:center;margin-top:28px}
 footer{background:var(--deep);color:#ffffffb3;border-top:1px solid #ffffff26;padding:22px max(5vw,16px);font-size:14px;text-align:center}
-@media(max-width:760px){.map{grid-template-columns:minmax(0,1fr)}.zoom{aspect-ratio:4/3}.zoom img{top:-126%}.site{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto}.site figure:first-child{grid-row:auto;grid-column:span 2}.two{grid-template-columns:minmax(0,1fr)}.view{padding-top:0}.view>img{position:static;width:calc(100% + 2*max(5vw,16px));max-width:none;margin-inline:calc(-1*max(5vw,16px));height:260px;margin-bottom:28px;-webkit-mask-image:linear-gradient(#000 45%,#0000);mask-image:linear-gradient(#000 45%,#0000)}.facts .in{grid-template-columns:repeat(2,minmax(0,1fr))}nav b{display:none}.scroll{margin-left:-12px}}
+@media(max-width:760px){.map{grid-template-columns:minmax(0,1fr)}.zoom{aspect-ratio:4/3}.zoom img{top:-126%}.site{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto}.site figure:first-child{grid-row:auto;grid-column:span 2}.two{grid-template-columns:minmax(0,1fr)}.view{padding-top:0}.view>img{position:static;width:calc(100% + 2*max(5vw,16px));max-width:none;margin-inline:calc(-1*max(5vw,16px));height:260px;margin-bottom:28px;-webkit-mask-image:linear-gradient(#000 45%,#0000);mask-image:linear-gradient(#000 45%,#0000)}.facts .in{grid-template-columns:repeat(2,minmax(0,1fr))}nav .lg{font-size:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card img,.grid img{transition:none}}
 </style>
 </head>
 <body>
 <nav><div class="in">
-  <b>Sitio 81 · Las Brisas de Maitencillo</b>
+  <a class="lg" href="#" aria-label="Enraízate Propiedades"><b>enr<u>a<span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span></u>zate</b></a>
   <div class="scroll">
     <a href="#sitio">El sitio</a><a href="#condominio">Condominio</a><a href="#ubicacion">Ubicación</a><a href="#tour">Tour 360°</a><a href="#fotos">Fotos</a><a href="#contacto">Contacto</a>
   </div>
@@ -211,7 +218,7 @@ footer{background:var(--deep);color:#ffffffb3;border-top:1px solid #ffffff26;pad
   </div>
 </div></section>
 
-<footer>Sitio N.º 81 · Condominio Las Brisas de Maitencillo. Publicación particular de la propietaria.</footer>
+<footer><div class="lg" role="img" aria-label="Enraízate Propiedades"><b>enr<u>a<span class="i">ı<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 12 7l10 12"/></svg></span></u>zate</b><small>Propiedades</small></div>Sitio N.º 81 · Condominio Las Brisas de Maitencillo</footer>
 
 <dialog id="box"><img id="big" alt=""><button id="prev" aria-label="Foto anterior">‹</button><button id="next" aria-label="Foto siguiente">›</button><button id="shut" aria-label="Cerrar">×</button></dialog>
 
